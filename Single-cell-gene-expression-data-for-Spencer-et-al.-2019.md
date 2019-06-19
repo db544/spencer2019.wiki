@@ -14,5 +14,4 @@ https://github.com/db544/spencer2019/tree/master/20_father_gene_expression
 ***
 
 Data format is described here:
-https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/matrices
-***
+https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/matrices> 
