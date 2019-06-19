@@ -2,4 +2,8 @@
 
 Spencer et al. _The Journal of Experimental Medicine_ 2019
 
+1. Patient gene expression data (gene counts matrices)
+https://github.com/db544/spencer2019/tree/master/10_patient_gene_expression
 
+2. Father gene expression data (gene counts matrices)
+https://github.com/db544/spencer2019/tree/master/20_father_gene_expression
